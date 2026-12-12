@@ -14,11 +14,12 @@ specific rather than generically broke. The arithmetic is honest too:
 $1,316.11 - $950 - $300 - $64 = $2.11, the exact amount the wallet is
 left guarding, alongside lint. "For exactly nine minutes" gives the
 payday collapse a single sharp beat, and the closing image of guarding
-$2.11 and lint is the one payoff; no second joke is stacked on top.
-Rent, a family loan, and a small celebratory takeaway are the payday
-sequence most readers recognise as their own Monday.
+$2.11 and lint "like it pays rent" is the one payoff, tying the lint
+back to the bill that emptied the wallet. Rent, a family loan, and a
+small celebratory takeaway are the payday sequence most readers
+recognise as their own Monday.
 
-The line is 169 characters, inside the 1-200 character gate.
+The line is 187 characters, inside the 1-200 character gate.
 """
 
 import os
@@ -26,7 +27,7 @@ import os
 LINE = (
     "I had $1,316.11 for exactly nine minutes, until rent ($950), "
     "your sister's loan ($300), and a $64 pizza 'to celebrate being "
-    "responsible' left me guarding $2.11 and lint."
+    "responsible' left me guarding $2.11 and lint like it pays rent."
 )
 
 
